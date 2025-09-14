@@ -4,7 +4,7 @@ What if your own language model could search the web and answer real-time questi
 
 In this project, we are building exactly that using:
 
-*🧠 Ollama – to run powerful language models like gemma3 on your local machine.
-*🔗 LangChain – to interface with LLMs from Python.
-*🌐 Bright Data MCP – to fetch live web content using real-world scraping tools.
-*🎨 Streamlit – to wrap everything in a clean, interactive user interface.
+* 🧠 Ollama – to run powerful language models like gemma3 on your local machine.
+* 🔗 LangChain – to interface with LLMs from Python.
+* 🌐 Bright Data MCP – to fetch live web content using real-world scraping tools.
+* 🎨 Streamlit – to wrap everything in a clean, interactive user interface.
